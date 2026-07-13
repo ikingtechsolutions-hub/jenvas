@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jenvas Store | Premium Palmyra Handcrafts & Eco-Friendly Products</title>
+  <meta name="description" content="Shop handcrafted Palmyra leaf baskets, organic clay pottery, and heritage foods directly from local cooperatives in Sri Lanka. Fast UK shipping, secure checkout.">
+  
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scroll-progress"></div>
+
+  <!-- Announcement Ribbon -->
+  <div class="announcement-bar">
+    <p>🚚 Free standard delivery on all UK orders over £30! <a href="#store" class="announcement-link">Shop Catalog Now</a></p>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo" id="nav-logo">
+        <img src="images/logo.jpg" alt="Jenvas Logo" class="logo-img">
+        <div class="logo-text-wrapper">
+          <span class="logo-title">JENVAS</span>
+          <span class="logo-subtitle">Clay & Palm</span>
+        </div>
+      </a>
+      <ul class="nav-menu" id="nav-menu">
+        <li class="nav-item"><a href="#" class="nav-link active" id="link-home">Home</a></li>
+        <li class="nav-item"><a href="#map-section" class="nav-link" id="link-map">Artisan Map</a></li>
+        <li class="nav-item"><a href="#store" class="nav-link" id="link-store">Shop Collection</a></li>
+        <li class="nav-item"><a href="#story" class="nav-link" id="link-story">Our Mission</a></li>
+        <li class="nav-item"><a href="#contact" class="nav-link" id="link-contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="cart-btn" id="cart-toggle-btn" aria-label="Open shopping cart">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="cart-badge" id="cart-badge">0</span>
+        </button>
+        <a href="#contact" class="btn btn-outline nav-cta">Wholesale Request</a>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Navigation Menu -->
+  <div class="mobile-nav" id="mobile-nav">
+    <ul class="mobile-menu">
+      <li><a href="#" class="mobile-link active" id="mlink-home">Home</a></li>
+      <li><a href="#map-section" class="mobile-link" id="mlink-map">Artisan Map</a></li>
+      <li><a href="#store" class="mobile-link" id="mlink-store">Shop Collection</a></li>
+      <li><a href="#story" class="mobile-link" id="mlink-story">Our Story</a></li>
+      <li><a href="#contact" class="mobile-link" id="mlink-contact">Contact</a></li>
+      <li><a href="#contact" class="btn btn-primary w-full text-center mt-4">Wholesale Request</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero Section (Asymmetrical leaf layout) -->
+  <section class="hero-section" id="home">
+    <!-- Ambient Floating Leaves -->
+    <div class="hero-leaf-drift" aria-hidden="true">
+      <div class="leaf-particle item-1"><i class="fa-solid fa-leaf"></i></div>
+      <div class="leaf-particle item-2"><i class="fa-solid fa-leaf"></i></div>
+      <div class="leaf-particle item-3"><i class="fa-solid fa-leaf"></i></div>
+      <div class="leaf-particle item-4"><i class="fa-solid fa-leaf"></i></div>
+    </div>
+
+    <div class="hero-container container">
+      <div class="hero-content">
+        <div class="tagline-badge">
+          <i class="fa-solid fa-seedling"></i> Traditional Ecological Crafts
+        </div>
+        <h1 class="hero-title">Crafted by Hand.<br>Rooted in <span class="text-palm text-serif">Clay & Palm</span>.</h1>
+        <p class="hero-description">
+          We curate Palmyra leaf baskets, organic kitchen pottery, and heritage saps directly from artisans in Sri Lanka's Northern and Eastern Provinces. Combating climate change with beautiful, plastic-free living.
+        </p>
+        <div class="hero-actions">
+          <a href="#store" class="btn btn-primary">Browse Shop <i class="fa-solid fa-chevron-right"></i></a>
+          <a href="#map-section" class="btn btn-secondary">Trace the Origins</a>
+        </div>
+      </div>
+      <div class="hero-image-frame">
+        <div class="leaf-shadow-overlay"></div>
+        <img src="images/hero.jpg" alt="Artisanal Palmyra woven baskets and organic pottery" class="hero-image">
+        <div class="floating-quote">
+          <p class="quote-text">"Every woven thread and thrown pot is a livelihood restored."</p>
+          <span class="quote-author">— Jegatheeswaran N., Founder</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Commercial Features Ribbon -->
+  <section class="stats-section">
+    <div class="container grid grid-4 stats-grid">
+      <div class="stat-card">
+        <div class="stat-icon"><i class="fa-solid fa-truck-fast"></i></div>
+        <h3>Fast UK Delivery</h3>
+        <p>Dispatched directly from London within 24-48 hours.</p>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon"><i class="fa-solid fa-heart-circle-check"></i></div>
+        <h3>Direct Support</h3>
+        <p>Proceeds directly fund rural craft cooperatives and schools.</p>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon"><i class="fa-solid fa-lock"></i></div>
+        <h3>Secure Checkout</h3>
+        <p>SSL protected transactions and full buyer guarantees.</p>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon"><i class="fa-solid fa-rotate-left"></i></div>
+        <h3>Hassle-Free Returns</h3>
+        <p>30-day money-back guarantee if you are not fully satisfied.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Artisan Map Section (Highly Unique UX) -->
+  <section class="map-section" id="map-section">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-subtitle">Trace the Craft</span>
+        <h2 class="section-title">Cooperatives of Northern Sri Lanka</h2>
+        <div class="section-divider"></div>
+        <p class="section-description max-w-2xl mx-auto">
+          Click on a cooperative region below to learn about the artisans, their traditional skills, and filter their unique products instantly.
+        </p>
+      </div>
+
+      <div class="grid grid-2 map-dashboard-grid">
+        <!-- Visual Clickable Map Component -->
+        <div class="map-container-visual">
+          <div class="map-wrapper-relative">
+            <!-- Simulated Map Outline using minimal clean styling -->
+            <div class="sri-lanka-outline">
+              <svg viewBox="0 0 100 150" class="sri-lanka-map-svg" aria-hidden="true">
+                <!-- Detailed stylized outline of Sri Lanka -->
+                <path d="M 48,6 
+                         C 53,6 55,9 53,13
+                         C 50,16 44,16 41,13
+                         C 40,10 43,6 48,6 Z
+                         M 46,16
+                         C 49,15 54,16 56,18
+                         C 63,22 73,33 75,47
+                         C 77,61 81,77 77,91
+                         C 73,105 65,123 54,137
+                         C 51,142 47,143 45,137
+                         C 36,123 28,105 24,91
+                         C 20,77 24,61 26,47
+                         C 27,33 37,22 46,16 Z" />
+              </svg>
+              <div class="grid-line horizontal"></div>
+              <div class="grid-line vertical"></div>
+              
+              <!-- Region Hotspots -->
+              <button class="map-hotspot active" id="pin-jaffna" style="top: 15%; left: 42%;" onclick="selectRegion('jaffna')">
+                <span class="pulse-ring"></span>
+                <i class="fa-solid fa-location-dot"></i>
+                <span class="hotspot-label">Jaffna (Palm Weavers)</span>
+              </button>
+
+              <button class="map-hotspot" id="pin-mannar" style="top: 32%; left: 28%;" onclick="selectRegion('mannar')">
+                <span class="pulse-ring"></span>
+                <i class="fa-solid fa-location-dot"></i>
+                <span class="hotspot-label">Mannar (Palm Sap)</span>
+              </button>
+
+              <button class="map-hotspot" id="pin-trinco" style="top: 45%; left: 65%;" onclick="selectRegion('trinco')">
+                <span class="pulse-ring"></span>
+                <i class="fa-solid fa-location-dot"></i>
+                <span class="hotspot-label">Trincomalee (Clay Pots)</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dynamic Information Panel -->
+        <div class="map-info-panel" id="map-info-panel">
+          <!-- Active Cooperative Card (Changes via JS) -->
+          <div class="coop-detail-card" id="coop-card">
+            <span class="coop-badge">Featured Cooperative</span>
+            <h3 class="coop-name" id="coop-name">Jaffna Palmyra Weavers Union</h3>
+            <p class="coop-desc" id="coop-desc">
+              Preserving a 1000-year-old weaving heritage, this cooperative empowers over 35 local women. Using wild-harvested Palmyra palm leaves, they weave ultra-durable utility baskets, creating financial stability for families affected by post-tsunami reconstruction.
+            </p>
+            <div class="coop-metrics">
+              <div class="coop-metric">
+                <span class="metric-val" id="coop-metric-1">35+</span>
+                <span class="metric-lbl">Weavers Supported</span>
+              </div>
+              <div class="coop-metric">
+                <span class="metric-val" id="coop-metric-2">100%</span>
+                <span class="metric-lbl">Biodegradable</span>
+              </div>
+            </div>
+            <button class="btn btn-primary btn-sm" id="coop-action-btn" onclick="filterByCoopCategory()">
+              View Palmyra Handcrafts
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Store/Catalog Showcase -->
+  <section class="store-section" id="store">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-subtitle">Our Marketplace</span>
+        <h2 class="section-title">Shop Authentic Products</h2>
+        <div class="section-divider"></div>
+        <p class="section-description max-w-2xl mx-auto">
+          Explore our range of fair-trade home goods and ambient food products. Every purchase makes a tangible impact.
+        </p>
+      </div>
+
+      <!-- Search & Catalog Utilities -->
+      <div class="catalog-utils-bar">
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass search-icon"></i>
+          <input type="text" id="catalog-search" placeholder="Search crafts or organic foods..." oninput="handleSearch(this.value)">
+        </div>
+        <div class="sort-box">
+          <label for="catalog-sort">Order by:</label>
+          <select id="catalog-sort" onchange="handleSort(this.value)">
+            <option value="default">Default Catalog</option>
+            <option value="price-low">Price: Low to High</option>
+            <option value="price-high">Price: High to Low</option>
+            <option value="popularity">Popularity (Reviews)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="filter-tabs" id="filter-tabs">
+        <button class="filter-tab active" data-filter="all">All Earth-Goods</button>
+        <button class="filter-tab" data-filter="handcrafts">Palmyra Handcrafts</button>
+        <button class="filter-tab" data-filter="ambient">Ambient Foods</button>
+        <button class="filter-tab" data-filter="ready-to-eat">Ready to Eat</button>
+        <button class="filter-tab" data-filter="drinks">Palm Drinks</button>
+        <button class="filter-tab" data-filter="pottery">Earthen Pottery</button>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="products-grid" id="products-grid">
+        <!-- Rendered Dynamically in JS with real images -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Cart Sidebar Drawer -->
+  <div class="cart-drawer-overlay" id="cart-drawer-overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-labelledby="cart-title">
+    <div class="cart-header">
+      <h2><i class="fa-solid fa-bag-shopping"></i> Your Basket</h2>
+      <button class="btn-close" id="cart-close-btn" aria-label="Close shopping cart"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    
+    <div class="cart-body" id="cart-body">
+      <!-- Empty Cart View -->
+      <div class="empty-cart" id="empty-cart">
+        <i class="fa-solid fa-seedling"></i>
+        <p>Your basket is currently empty.</p>
+        <button class="btn btn-primary" onclick="closeCart()">Explore Shop</button>
+      </div>
+
+      <!-- Cart Items Container -->
+      <div class="cart-items" id="cart-items">
+        <!-- Rendered dynamically in JS -->
+      </div>
+    </div>
+
+    <div class="cart-footer" id="cart-footer">
+      <div class="cart-summary">
+        <div class="summary-line">
+          <span>Subtotal</span>
+          <span class="summary-val" id="cart-subtotal">£0.00</span>
+        </div>
+        <div class="summary-line">
+          <span>Standard Delivery</span>
+          <span class="summary-val text-green" id="cart-shipping">Calculated next</span>
+        </div>
+        <div class="summary-divider"></div>
+        <div class="summary-line total">
+          <span>Total</span>
+          <span class="summary-val" id="cart-total">£0.00</span>
+        </div>
+      </div>
+      <button class="btn btn-primary w-full btn-checkout" id="btn-checkout" onclick="triggerCheckout()">
+        Proceed to Secured Checkout <i class="fa-solid fa-lock"></i>
+      </button>
+      <div class="coop-quote-drawer">
+        <p class="drawer-quote">"Supporting fair wages and sustainable wild-harvesting practices across Sri Lanka."</p>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Mission & Story Section -->
+  <section class="story-section" id="story">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-subtitle">Our Purpose</span>
+        <h2 class="section-title">The Story Behind the Palmyra</h2>
+        <div class="section-divider"></div>
+      </div>
+      
+      <div class="grid grid-2 story-grid-detail">
+        <div class="story-text-column">
+          <h3 class="text-serif">Rebuilding Lives Through Traditional Skills</h3>
+          <p>
+            The inspiration for Jenvas Ltd arose from a visit to Northern and Eastern Sri Lanka in 2004 during the ceasefire. Seeing severe unemployment, displacement, and the destruction of traditional tropical ecosystems, our founder, <strong>Jegatheeswaran Navaratnam</strong>, sought a mechanism for community rehabilitation.
+          </p>
+          <p>
+            He recognized the immense value of native <strong>Palmyra palm trees</strong>. By organizing local weavers—mainly women—into fair-trade cooperatives, Jenvas helped rebuild livelihoods. The baskets are strong, reusable, and act as a natural antidote to plastic pollution.
+          </p>
+          <p>
+            In 2015, Jenvas Ltd was incorporated in the UK to bridge the gap between these rural cooperatives and international buyers, expanding our collection to include clay cookware and organic palm-sap sweeteners.
+          </p>
+          <blockquote class="custom-blockquote">
+            "We believe in investments that promote sustainable community wellbeing and preserve cultural heritage."
+          </blockquote>
+        </div>
+        <div class="story-image-column">
+          <div class="jagan-frame-box">
+            <img src="images/jagan.jpg" alt="Jegatheeswaran Navaratnam" class="jagan-img-styled">
+            <div class="jagan-info-badge">
+              <h4>J. Navaratnam</h4>
+              <p>Founder of Jenvas Ltd</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Animated History Timeline -->
+      <div class="timeline mt-12">
+        <div class="timeline-line"></div>
+        
+        <div class="timeline-item left reveal-on-scroll">
+          <div class="timeline-marker">2004</div>
+          <div class="timeline-content">
+            <span class="timeline-date">December 2004</span>
+            <h4>Tsunami Response</h4>
+            <p>Direct assessment of structural damages and displacement, creating projects to restore traditional tropical forestry.</p>
+          </div>
+        </div>
+        
+        <div class="timeline-item right reveal-on-scroll">
+          <div class="timeline-marker">2005</div>
+          <div class="timeline-content">
+            <span class="timeline-date">Mid 2005</span>
+            <h4>Cooperative Launch</h4>
+            <p>Empowering local families to weave and market strong, reusable Palmyra palm leaf baskets for direct fair-trade income.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item left reveal-on-scroll">
+          <div class="timeline-marker">2006</div>
+          <div class="timeline-content">
+            <span class="timeline-date">2006 Conference</span>
+            <h4>Advocating Development</h4>
+            <p>Navaratnam participates in the Commonwealth Business Council's Investment Conference in London, advocating for rural investment.</p>
+          </div>
+        </div>
+        
+        <div class="timeline-item right reveal-on-scroll">
+          <div class="timeline-marker">2015</div>
+          <div class="timeline-content">
+            <span class="timeline-date">UK Incorporation</span>
+            <h4>E-Commerce Platform</h4>
+            <p>Establishing Jenvas Ltd in London to scale direct-sales distribution across Europe.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Wholesale Section -->
+  <section class="contact-section" id="contact">
+    <div class="container grid grid-2 contact-grid">
+      <div class="contact-info-column">
+        <span class="section-subtitle">Partner With Us</span>
+        <h2 class="section-title">Bulk & Wholesale Orders</h2>
+        <p class="contact-intro">
+          Are you a restaurant looking for traditional clay cookware, a zero-waste grocery store wanting to stock Palmyra baskets, or interested in a wholesale catalog? Send us an inquiry.
+        </p>
+        
+        <div class="info-items">
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-warehouse"></i></div>
+            <div class="info-text">
+              <h5>HQ Warehouse</h5>
+              <p>9 Pennine Mansions, Pennine Drive, Cricklewood, NW2 1NS, London, United Kingdom</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+            <div class="info-text">
+              <h5>Phone Inquiries</h5>
+              <p>+44 (0) 7900 960567</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-envelope-open-text"></i></div>
+            <div class="info-text">
+              <h5>Email Contact</h5>
+              <p>sales@jenvas.org</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="social-wrapper">
+          <h5>Follow Our Impact</h5>
+          <div class="social-links">
+            <a href="https://www.facebook.com/JNL321?/pnref=lhc" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://twitter.com/@Nwaren/" target="_blank" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://instagram.com/jegatheeswarannavaratnam" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.youtube.com/channel/UC4176Yt4pB6m7_kOWguKhzA" target="_blank" aria-label="Youtube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-column">
+        <div class="form-container">
+          <h4>Inquire Today</h4>
+          <p>Fill out the form below and our sales director will get back to you shortly.</p>
+          
+          <form id="contact-form" onsubmit="handleFormSubmit(event)">
+            <div class="form-group">
+              <label for="form-name">Contact Person</label>
+              <div class="input-wrapper">
+                <i class="fa-solid fa-user input-icon"></i>
+                <input type="text" id="form-name" placeholder="John Doe" required>
+              </div>
+              <span class="error-msg" id="name-error">Please enter your name.</span>
+            </div>
+            
+            <div class="form-group">
+              <label for="form-email">Business Email</label>
+              <div class="input-wrapper">
+                <i class="fa-solid fa-envelope input-icon"></i>
+                <input type="email" id="form-email" placeholder="john@company.com" required>
+              </div>
+              <span class="error-msg" id="email-error">Please enter a valid email address.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="form-subject">Inquiry Subject</label>
+              <div class="input-wrapper">
+                <i class="fa-solid fa-circle-info input-icon"></i>
+                <select id="form-subject" required>
+                  <option value="" disabled selected>Select subject</option>
+                  <option value="wholesale">Wholesale Purchasing & Catalogs</option>
+                  <option value="culinary">Bulk Clay Pottery for Restaurants</option>
+                  <option value="cooperative">Cooperative Sourcing Questions</option>
+                  <option value="order">Order Tracking / Customer Support</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="form-message">Detailed Requirements</label>
+              <textarea id="form-message" rows="4" placeholder="List desired product quantities, timeline, or wholesale questions..." required></textarea>
+              <span class="error-msg" id="message-error">Please enter your message.</span>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-full" id="btn-submit">
+              Submit Request <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </form>
+          
+          <div class="success-message" id="form-success">
+            <i class="fa-solid fa-circle-check"></i>
+            <h4>Inquiry Submitted!</h4>
+            <p>Thank you. We will contact you at the email provided within 24 hours.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter Section -->
+  <section class="newsletter-section">
+    <div class="container text-center">
+      <h2 class="newsletter-title text-serif">Join the Sustainable Circle</h2>
+      <p class="newsletter-description">Subscribe to receive recipe ideas, craft releases, and updates from cooperatives.</p>
+      <form class="newsletter-form" onsubmit="handleNewsletter(event)">
+        <input type="email" id="newsletter-email" placeholder="Enter your email address" required aria-label="Email address">
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </form>
+      <div id="newsletter-success" class="newsletter-success">
+        <i class="fa-solid fa-circle-check"></i> Subscribed successfully! Thank you.
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container grid grid-4 footer-grid">
+      <div class="footer-col-about">
+        <a href="#" class="footer-logo">JENVAS</a>
+        <p>Promoting sustainable agriculture, traditional skills preservation, and climate-positive product distribution across Europe.</p>
+        <p class="copyright">&copy; 2026 Jenvas Ltd. UK Company No. 09765243.</p>
+      </div>
+      
+      <div>
+        <h5 class="footer-title">Craft Regions</h5>
+        <ul class="footer-links">
+          <li><a href="#map-section" onclick="selectRegion('jaffna')">Jaffna (Palm Crafts)</a></li>
+          <li><a href="#map-section" onclick="selectRegion('mannar')">Mannar (Palm Jaggery)</a></li>
+          <li><a href="#map-section" onclick="selectRegion('trinco')">Trincomalee (Clay Cookware)</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5 class="footer-title">Navigation</h5>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#map-section">Artisan Map</a></li>
+          <li><a href="#store">Product Shop</a></li>
+          <li><a href="#story">Our Mission</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5 class="footer-title">SSL Encryption</h5>
+        <div class="ssl-seals">
+          <div class="seal-item">
+            <i class="fa-solid fa-lock text-accent"></i> <span>SSL Secured Payments</span>
+          </div>
+          <div class="seal-item">
+            <i class="fa-solid fa-handshake text-accent"></i> <span>Fair Trade Verified</span>
+          </div>
+        </div>
+        <p class="credit-text">Crafted with unique organic visual aesthetics, aligning with the ecological concept of Palmyra palm and earthenware clay.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Notification Toast -->
+  <div class="toast-notification" id="toast">
+    <i class="fa-solid fa-seedling"></i> <span id="toast-text">Item added to cart!</span>
+  </div>
+
+  <!-- AI Chatbot Assistant -->
+  <div class="chatbot-widget" id="chatbot-widget">
+    <button class="chatbot-toggle" id="chatbot-toggle" aria-label="Toggle Chat Assistant">
+      <i class="fa-solid fa-comments"></i>
+      <span class="chatbot-pulse"></span>
+    </button>
+    <div class="chatbot-container" id="chatbot-container">
+      <div class="chatbot-header">
+        <div class="chatbot-avatar">
+          <i class="fa-solid fa-leaf"></i>
+        </div>
+        <div class="chatbot-header-info">
+          <h4>Liyana</h4>
+          <span class="status-indicator">Online Eco-Guide</span>
+        </div>
+        <button class="chatbot-close" id="chatbot-close-btn" aria-label="Close Chat"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="chatbot-messages" id="chatbot-messages">
+        <!-- Messages rendered dynamically -->
+        <div class="chat-message received">
+          <p>Hi there! 🍃 I'm <strong>Liyana</strong>, your Jenvas Eco-Guide. How can I help you support our Sri Lankan cooperatives today?</p>
+        </div>
+      </div>
+      <div class="chatbot-suggestions" id="chatbot-suggestions">
+        <button class="suggest-btn" onclick="sendChatPrompt('What is Palmyra?')">What is Palmyra?</button>
+        <button class="suggest-btn" onclick="sendChatPrompt('Where do proceeds go?')">Where do proceeds go?</button>
+        <button class="suggest-btn" onclick="sendChatPrompt('Wholesale pricing')">Wholesale Pricing</button>
+        <button class="suggest-btn" onclick="sendChatPrompt('Track my order')">Track Order</button>
+      </div>
+      <form class="chatbot-input-form" id="chatbot-input-form" onsubmit="handleChatSubmit(event)">
+        <input type="text" id="chatbot-input" placeholder="Type a message..." required>
+        <button type="submit" class="chatbot-send-btn" aria-label="Send message"><i class="fa-solid fa-paper-plane"></i></button>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
